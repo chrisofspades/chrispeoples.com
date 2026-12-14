@@ -16,9 +16,17 @@ The rules are simple:
 
 In 2026, choose 6 books that have titles that contain:
 
-## Six/6 ❓
+## Six/6 ✅
 
 >Titles for this category need to include the word “six” or number “6” somewhere in the title, even if they are part of another word or number.
+
+<figure>
+    <img src="six-wakes-cover.jpg" alt="Six Wakes cover" width="85">
+    <figcaption>
+        <cite>Six Wakes</cite>, by Mur Lafferty<br>  
+        Completed November 21, 2026
+    </figcaption>
+</figure>
 
 ## Cold Weather ✅
 
